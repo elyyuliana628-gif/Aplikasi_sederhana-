@@ -1,0 +1,55 @@
+
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Furniture Order</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<h1>Furniture Order</h1>
+
+<!-- FORM DAFTAR -->
+<div id="daftar">
+    <h2>Daftar Akun</h2>
+    <input id="nama" placeholder="Nama">
+    <input id="user" placeholder="Username">
+    <input id="pass" type="password" placeholder="Password">
+    <button onclick="daftar()">Daftar</button>
+    <p>Sudah punya akun?
+    <button onclick="tampilLogin()">Login</button></p>
+</div>
+
+<!-- FORM LOGIN -->
+<div id="login" class="hidden">
+    <h2>Login Akun</h2>
+    <input id="username" placeholder="Username">
+    <input id="password" type="password" placeholder="Password">
+    <button onclick="login()">Masuk</button>
+    <button onclick="tampilDaftar()">Daftar</button>
+</div>
+
+<!-- HALAMAN UTAMA -->
+<div id="home" class="hidden">
+    <h2>Welcome di Dunia Elf</h2>
+    <p id="salam"></p>
+
+    <h3>Menu Furniture</h3>
+
+    <button onclick="pesan('Kursi',150000)">
+        Pesan Kursi Rp150.000
+    </button>
+
+    <button onclick="pesan('Meja',250000)">
+        Pesan Meja Rp250.000
+    </button>
+
+    <h3>Pesanan Saya</h3>
+    <p id="hasil">Belum ada pesanan</p>
+
+    <button onclick="logout()">Logout</button>
+</div>
+
+<script src="script.js"></script>
+</body>
+</html>
